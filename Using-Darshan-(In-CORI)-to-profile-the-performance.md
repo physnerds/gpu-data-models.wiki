@@ -10,7 +10,7 @@ We want to profile both the HDF5 related calls along with the POSIX and (in the 
 
 `$ LD_PRELOAD="$DARSHAN_BASE_DIR/lib/libdarshan.so" ./getdunehdf5`
 
-Log files live here: `/pscratch/darshanlogs/` with directory structure as year/month/day/
+Log files live here: `/global/cscratch1/sd/darshanlogs/` with directory structure as year/month/day/
 
 To get the performance summary plots
 
