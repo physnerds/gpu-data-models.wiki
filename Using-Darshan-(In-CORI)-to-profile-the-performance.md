@@ -8,7 +8,7 @@ We want to profile both the HDF5 related calls along with the POSIX and (in the 
 
 `$module swap darshan/3.3.1-hdf5`
 
-`$ LD_PRELOAD="$DARSHAN_BASE_DIR/lib/libdarshan.so" ./getdunehdf5.cc`
+`$ LD_PRELOAD="$DARSHAN_BASE_DIR/lib/libdarshan.so" ./getdunehdf5`
 
 Log files live here: `/pscratch/darshanlogs/` with directory structure as year/month/day/
 
